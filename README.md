@@ -9,7 +9,7 @@ This project contains automated end-to-end tests using **Cypress** for the GrabD
 
 Just make sure node.js is downloaded on your device. 
 
-Run this command to initialize project
+Run this command to initialize project:
 npm init -y
 
 In terminal now run this one to download cypress: 
